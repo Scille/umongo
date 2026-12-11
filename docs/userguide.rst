@@ -482,7 +482,7 @@ for a working example of i18n with `flask-babel <https://pythonhosted.org/Flask-
 .. note::
     To set up i18n inside your app, you should start with `messages.pot
     <https://github.com/Scille/umongo/tree/master/messages.pot>`_ which is
-    a translation template of all the messages used in umongo (and it dependancy marshmallow).
+    a translation template of all the messages used in umongo (and it dependency marshmallow).
 
 
 Marshmallow integration
